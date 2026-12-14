@@ -1856,6 +1856,7 @@ It is inspired by, contains code from and is designed to stay close to [Kubeval]
 - [njsscan](https://opensecurity.in) — A static application testing (SAST) tool that can find insecure code patterns in your node.js applications using simple pattern matcher from libsast and syntax-aware semantic code pattern search tool semgrep.
 
 - [NodeJSScan](https://opensecurity.in) — A static security code scanner for Node.js applications powered by libsast and semgrep that builds on the njsscan cli tool. It features a UI with various dashboards about an application's security status.
+- [npm-install-audit](https://github.com/cryptostrapon/npm-install-audit) — Read-only CLI and GitHub Action that checks a repository you did not write for install hooks and other code that runs before or during npm install.
 
 - [standard](http://standardjs.com) — An npm module that checks for Javascript Styleguide issues.
 
